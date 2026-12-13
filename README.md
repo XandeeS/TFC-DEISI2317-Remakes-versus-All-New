@@ -7,8 +7,8 @@
 - **Instituição:** Universidade Lusófona
 - **Curso:** Licenciatura em Ciência de Dados
 - **Ano letivo:** 2026/2027
-- **Estudante:** [Nome do estudante]
-- **Orientador:** [Nome do orientador]
+- **Estudante:** Alexandre Sousa
+- **Orientador:** Luís Campos
 
 ## 1. Enquadramento
 
